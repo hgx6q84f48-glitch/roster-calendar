@@ -1,11 +1,17 @@
 # ROSTER CHANGES (tracking since 21 Nov 2026)
 
-**Total changes: 5**
-- 👥 Crew: 5
+**Total changes: 6**
+- 👥 Crew: 6
 
 Days currently different from the original roster: 0
 
 _Tracked from tomorrow onwards. Today's duties are excluded because actual flight times creep in on the day._
+
+## Logged 29 Nov 2026 14:55
+
+- **03 Dec 2026** 👥 Crew: ✈️ JNB-LOS-JNB
+    - − Cabin Crew: Olela Selemani
+    - + Cabin Crew: Palesa Tenza
 
 ## Logged 28 Nov 2026 19:57
 
