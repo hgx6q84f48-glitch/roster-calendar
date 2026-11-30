@@ -327,7 +327,24 @@
     "Block 05h55",
     "Track: https://www.flightradar24.com/data/flights/sa61"
    ],
-   "crew": null,
+   "crew": [
+    "── Flight Crew ──",
+    "Captain: Jacob Setlhake (Pilot In Command)",
+    "First Officer: Siphesihle Mabaso (Co-Pilot)",
+    "First Officer: Kyle Naidoo (Inflight Relief Seat 4)",
+    "First Officer: Vaughan Chapman (Inflight Relief Seat 3)",
+    "── Cabin Crew ──",
+    "Purser: Nombuso Koti",
+    "Cabin Crew: Tlamelo Monchwe",
+    "Cabin Crew: Templeton Oyo",
+    "Cabin Crew: Jordan Mays",
+    "Cabin Crew: Sibusiso Moela",
+    "Cabin Crew: Androniccah Makgaka",
+    "Cabin Crew: Sandile Molemane",
+    "Cabin Crew: Velile Tshabalala",
+    "Cabin Crew: Alexandrina Peter",
+    "Cabin Crew: Phila Sibisi"
+   ],
    "end": "2027-01-01 05:25",
    "start": "2026-12-31 13:55",
    "summary": "✈️ JNB-LOS-JNB"

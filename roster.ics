@@ -21,7 +21,14 @@ DESCRIPTION:Report\n31 Dec 13:55L (11:55Z)\nJNB\n\n31 Dec\nSA60  JNB → L
  d\nTel: 0023417743573\nArr 31 Dec 20:30L (19:30Z) · 21:30 SA\nDep 31 Dec 
  22:00L (21:00Z) · 23:00 SA\n\n31 Dec\nSA61  LOS → JNB\nDep 22:00L (21:0
  0Z)\nArr 01 Jan 04:55L (02:55Z)\nBlock 05h55\nTrack: https://www.flightrad
- ar24.com/data/flights/sa61
+ ar24.com/data/flights/sa61\n\n── Flight Crew ──\nCaptain: Jacob Se
+ tlhake (Pilot In Command)\nFirst Officer: Siphesihle Mabaso (Co-Pilot)\nFi
+ rst Officer: Kyle Naidoo (Inflight Relief Seat 4)\nFirst Officer: Vaughan 
+ Chapman (Inflight Relief Seat 3)\n\n── Cabin Crew ──\nPurser: Nomb
+ uso Koti\nCabin Crew: Tlamelo Monchwe\nCabin Crew: Templeton Oyo\nCabin Cr
+ ew: Jordan Mays\nCabin Crew: Sibusiso Moela\nCabin Crew: Androniccah Makga
+ ka\nCabin Crew: Sandile Molemane\nCabin Crew: Velile Tshabalala\nCabin Cre
+ w: Alexandrina Peter\nCabin Crew: Phila Sibisi
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🟢 DAY OFF
@@ -937,27 +944,19 @@ DESCRIPTION:A340 SKILLS CREW - C\nOther Course\n\n11:15L (09:15Z) - 17:15L
  EF
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:📘 A340ETOP
-DTSTART:20260602T070000
-DTEND:20260602T130000
-DESCRIPTION:A340 ETOPS SIM\nOther Course\n\n07:00L (05:00Z) - 13:00L (11:0
- 0Z)\n\n── Modules ──\n07:00L - 08:30L\nA340 SIM 1 BRIEF\n\n08:30L 
- - 12:30L\nA340 SIM 1DAY SIM\n\n12:30L - 13:00L\nA340 SIM 1 DAY DEBRIEF
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:📊 JUN 2026 TOTALS
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
-DTSTAMP:20261129T210813Z
+DTSTAMP:20261130T025219Z
 UID:totals-2026-06@roster-calendar
 DESCRIPTION:Block time: 29h10\nSectors: 4\nPairings: 2\nReserve days: 3\nT
- raining days: 3\nLeave/sick days: 0\nDays off: 9
+ raining days: 2\nLeave/sick days: 0\nDays off: 9
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:📊 JUL 2026 TOTALS
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
-DTSTAMP:20261129T210813Z
+DTSTAMP:20261130T025219Z
 UID:totals-2026-07@roster-calendar
 DESCRIPTION:Block time: 20h50\nSectors: 2\nPairings: 1\nReserve days: 2\nT
  raining days: 0\nLeave/sick days: 16\nDays off: 6
@@ -966,7 +965,7 @@ BEGIN:VEVENT
 SUMMARY:📊 AUG 2026 TOTALS
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
-DTSTAMP:20261129T210813Z
+DTSTAMP:20261130T025219Z
 UID:totals-2026-08@roster-calendar
 DESCRIPTION:Block time: 41h40\nSectors: 4\nPairings: 2\nReserve days: 4\nT
  raining days: 0\nLeave/sick days: 1\nDays off: 13
@@ -975,7 +974,7 @@ BEGIN:VEVENT
 SUMMARY:📊 SEP 2026 TOTALS
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
-DTSTAMP:20261129T210813Z
+DTSTAMP:20261130T025219Z
 UID:totals-2026-09@roster-calendar
 DESCRIPTION:Block time: 30h15\nSectors: 3\nPairings: 2\nReserve days: 7\nT
  raining days: 1\nLeave/sick days: 2\nDays off: 10
@@ -984,7 +983,7 @@ BEGIN:VEVENT
 SUMMARY:📊 OCT 2026 TOTALS
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
-DTSTAMP:20261129T210813Z
+DTSTAMP:20261130T025219Z
 UID:totals-2026-10@roster-calendar
 DESCRIPTION:Block time: 65h20\nSectors: 7\nPairings: 3\nReserve days: 1\nT
  raining days: 0\nLeave/sick days: 7\nDays off: 8
@@ -993,7 +992,7 @@ BEGIN:VEVENT
 SUMMARY:📊 NOV 2026 TOTALS
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-DTSTAMP:20261129T210813Z
+DTSTAMP:20261130T025219Z
 UID:totals-2026-11@roster-calendar
 DESCRIPTION:Block time: 20h50\nSectors: 2\nPairings: 1\nReserve days: 3\nT
  raining days: 3\nLeave/sick days: 6\nDays off: 11
@@ -1002,18 +1001,18 @@ BEGIN:VEVENT
 SUMMARY:📊 DEC 2026 TOTALS
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-DTSTAMP:20261129T210813Z
+DTSTAMP:20261130T025219Z
 UID:totals-2026-12@roster-calendar
 DESCRIPTION:Block time: 66h10\nSectors: 8\nPairings: 4\nReserve days: 3\nT
  raining days: 0\nLeave/sick days: 3\nDays off: 9
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🔄 Synced 29 Nov 23:08
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-DTSTAMP:20261129T210813Z
+SUMMARY:🔄 Synced 30 Nov 04:52
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+DTSTAMP:20261130T025219Z
 UID:sync-marker@roster-calendar
-DESCRIPTION:Last successful roster update: 29 Nov 2026 23:08\nDuties loade
- d: 142
+DESCRIPTION:Last successful roster update: 30 Nov 2026 04:52\nDuties loade
+ d: 141
 END:VEVENT
 END:VCALENDAR
