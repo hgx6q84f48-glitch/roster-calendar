@@ -1,11 +1,16 @@
 # ROSTER CHANGES (tracking since 21 Nov 2026)
 
-**Total changes: 6**
+**Total changes: 7**
+- 🔄 Swapped: 1
 - 👥 Crew: 6
 
-Days currently different from the original roster: 0
+Days currently different from the original roster: 1
 
 _Tracked from tomorrow onwards. Today's duties are excluded because actual flight times creep in on the day._
+
+## Logged 02 Dec 2026 18:15
+
+- **03 Dec 2026** 🔄 Swapped: ✈️ JNB-LOS-JNB → 🟠 RESERVE
 
 ## Logged 29 Nov 2026 14:55
 

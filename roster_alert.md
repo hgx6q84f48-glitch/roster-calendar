@@ -1,10 +1,9 @@
 @hgx6q84f48-glitch
 
-Logged 29 Nov 2026 14:55
+Logged 02 Dec 2026 18:15
 
-- **03 Dec** 👥 Crew: ✈️ JNB-LOS-JNB
-    - Crew list changed
+- **03 Dec** 🔄 Swapped: ✈️ JNB-LOS-JNB → 🟠 RESERVE
 
-Total changes since original roster: 6
+Total changes since original roster: 7
 
 Full log: https://github.com/hgx6q84f48-glitch/roster-calendar/blob/main/roster_changes.md
