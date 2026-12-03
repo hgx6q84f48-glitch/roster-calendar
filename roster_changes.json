@@ -64,6 +64,16 @@
    "lines": [],
    "logged": "02 Dec 2026 18:15",
    "summary": "✈️ JNB-LOS-JNB → 🟠 RESERVE"
+  },
+  {
+   "category": "Crew",
+   "date": "2026-12-08",
+   "lines": [
+    "− Cabin Crew: Jaco Grobler",
+    "+ Cabin Crew: Mulaba Lukamba"
+   ],
+   "logged": "03 Dec 2026 21:00",
+   "summary": "✈️ JNB-PER-JNB"
   }
  ],
  "tracking_since": "21 Nov 2026"

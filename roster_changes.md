@@ -1,12 +1,18 @@
 # ROSTER CHANGES (tracking since 21 Nov 2026)
 
-**Total changes: 7**
+**Total changes: 8**
 - 🔄 Swapped: 1
-- 👥 Crew: 6
+- 👥 Crew: 7
 
-Days currently different from the original roster: 1
+Days currently different from the original roster: 0
 
 _Tracked from tomorrow onwards. Today's duties are excluded because actual flight times creep in on the day._
+
+## Logged 03 Dec 2026 21:00
+
+- **08 Dec 2026** 👥 Crew: ✈️ JNB-PER-JNB
+    - − Cabin Crew: Jaco Grobler
+    - + Cabin Crew: Mulaba Lukamba
 
 ## Logged 02 Dec 2026 18:15
 
