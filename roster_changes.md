@@ -1,12 +1,20 @@
 # ROSTER CHANGES (tracking since 21 Nov 2026)
 
-**Total changes: 9**
+**Total changes: 11**
 - 🔄 Swapped: 2
-- 👥 Crew: 7
+- 👥 Crew: 9
 
 Days currently different from the original roster: 0
 
 _Tracked from tomorrow onwards. Today's duties are excluded because actual flight times creep in on the day._
+
+## Logged 11 Dec 2026 02:30
+
+- **17 Dec 2026** 👥 Crew: ✈️ JNB-PER-JNB
+    - − Cabin Crew: Agnes Maabane
+    - + Cabin Crew: George Wanyane
+- **31 Dec 2026** 👥 Crew: ✈️ JNB-LOS-JNB
+    - − Cabin Crew: Androniccah Makgaka
 
 ## Logged 06 Dec 2026 19:25
 
