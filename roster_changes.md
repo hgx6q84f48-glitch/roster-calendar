@@ -1,12 +1,18 @@
 # ROSTER CHANGES (tracking since 21 Nov 2026)
 
-**Total changes: 11**
+**Total changes: 12**
 - 🔄 Swapped: 2
-- 👥 Crew: 9
+- 👥 Crew: 10
 
 Days currently different from the original roster: 0
 
 _Tracked from tomorrow onwards. Today's duties are excluded because actual flight times creep in on the day._
+
+## Logged 11 Dec 2026 17:49
+
+- **17 Dec 2026** 👥 Crew: ✈️ JNB-PER-JNB
+    - + Cabin Crew: Kurt Esbend
+    - − Cabin Crew: Thabang Molewa
 
 ## Logged 11 Dec 2026 02:30
 
