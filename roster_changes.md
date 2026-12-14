@@ -1,12 +1,18 @@
 # ROSTER CHANGES (tracking since 21 Nov 2026)
 
-**Total changes: 12**
+**Total changes: 13**
 - 🔄 Swapped: 2
-- 👥 Crew: 10
+- 👥 Crew: 11
 
 Days currently different from the original roster: 0
 
 _Tracked from tomorrow onwards. Today's duties are excluded because actual flight times creep in on the day._
+
+## Logged 14 Dec 2026 20:25
+
+- **17 Dec 2026** 👥 Crew: ✈️ JNB-PER-JNB
+    - + Cabin Crew: Masego Teme
+    - − Cabin Crew: Slungile Makhaya
 
 ## Logged 11 Dec 2026 17:49
 
