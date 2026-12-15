@@ -1,12 +1,36 @@
 # ROSTER CHANGES (tracking since 21 Nov 2026)
 
-**Total changes: 13**
+**Total changes: 33**
 - 🔄 Swapped: 2
 - 👥 Crew: 11
+- ➕ Added: 20
 
 Days currently different from the original roster: 0
 
 _Tracked from tomorrow onwards. Today's duties are excluded because actual flight times creep in on the day._
+
+## Logged 15 Dec 2026 16:25
+
+- **02 Jan 2027** ➕ Added: 🟢 DAY OFF
+- **03 Jan 2027** ➕ Added: 🟠 RESERVE
+- **04 Jan 2027** ➕ Added: 🟠 RESERVE
+- **05 Jan 2027** ➕ Added: 🟢 DAY OFF
+- **06 Jan 2027** ➕ Added: 🟢 DAY OFF
+- **07 Jan 2027** ➕ Added: ✈️ JNB-PER-JNB
+- **12 Jan 2027** ➕ Added: 🟢 DAY OFF
+- **13 Jan 2027** ➕ Added: 🟢 DAY OFF
+- **14 Jan 2027** ➕ Added: 🟠 RESERVE
+- **15 Jan 2027** ➕ Added: 🟠 RESERVE
+- **16 Jan 2027** ➕ Added: 🟡 OPEN
+- **17 Jan 2027** ➕ Added: 🟢 DAY OFF
+- **18 Jan 2027** ➕ Added: ✈️ JNB-PER-JNB
+- **22 Jan 2027** ➕ Added: 🟢 DAY OFF
+- **25 Jan 2027** ➕ Added: 🟠 RESERVE
+- **26 Jan 2027** ➕ Added: 🟠 RESERVE
+- **27 Jan 2027** ➕ Added: 🟠 RESERVE
+- **28 Jan 2027** ➕ Added: 🟢 DAY OFF
+- **29 Jan 2027** ➕ Added: 🟢 DAY OFF
+- **30 Jan 2027** ➕ Added: ✈️ JNB-PER-JNB
 
 ## Logged 14 Dec 2026 20:25
 

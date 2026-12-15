@@ -1,18 +1,4 @@
 {
- "2026-12-15": [
-  {
-   "body": [
-    "Reserve Window",
-    "06:00L (04:00Z) - 20:00L (18:00Z)",
-    "Type: RESO",
-    "Base: Johannesburg Int'l"
-   ],
-   "crew": null,
-   "end": "2026-12-15 20:00",
-   "start": "2026-12-15 06:00",
-   "summary": "🟠 RESERVE"
-  }
- ],
  "2026-12-16": [
   {
    "body": [],
@@ -187,6 +173,338 @@
    "end": "2027-01-01 05:25",
    "start": "2026-12-31 13:55",
    "summary": "✈️ JNB-LOS-JNB"
+  }
+ ],
+ "2027-01-02": [
+  {
+   "body": [],
+   "crew": null,
+   "end": "2027-01-03 06:00",
+   "start": "2027-01-02 00:00",
+   "summary": "🟢 DAY OFF"
+  }
+ ],
+ "2027-01-03": [
+  {
+   "body": [
+    "Reserve Window",
+    "08:30L (06:30Z) - 19:30L (17:30Z)",
+    "Type: 340F",
+    "Base: Johannesburg Int'l"
+   ],
+   "crew": null,
+   "end": "2027-01-03 19:30",
+   "start": "2027-01-03 08:30",
+   "summary": "🟠 RESERVE"
+  }
+ ],
+ "2027-01-04": [
+  {
+   "body": [
+    "Reserve Window",
+    "08:30L (06:30Z) - 19:30L (17:30Z)",
+    "Type: 340F",
+    "Base: Johannesburg Int'l"
+   ],
+   "crew": null,
+   "end": "2027-01-04 19:30",
+   "start": "2027-01-04 08:30",
+   "summary": "🟠 RESERVE"
+  }
+ ],
+ "2027-01-05": [
+  {
+   "body": [],
+   "crew": null,
+   "end": "2027-01-06 06:00",
+   "start": "2027-01-05 00:00",
+   "summary": "🟢 DAY OFF"
+  }
+ ],
+ "2027-01-06": [
+  {
+   "body": [],
+   "crew": null,
+   "end": "2027-01-07 06:00",
+   "start": "2027-01-06 06:00",
+   "summary": "🟢 DAY OFF"
+  }
+ ],
+ "2027-01-07": [
+  {
+   "body": [
+    "Report",
+    "07 Jan 19:05L (17:05Z)",
+    "JNB",
+    "07 Jan",
+    "SA280  JNB → PER",
+    "Dep 20:35L (18:35Z)",
+    "Arr 08 Jan 12:10L (04:10Z)",
+    "Block 09h35",
+    "Track: https://www.flightradar24.com/data/flights/sa280",
+    "Layover",
+    "Rendevous Hotel",
+    "Tel: (61)8 9245 1000",
+    "Email: npasqual@tfehotels.com",
+    "Arr 08 Jan 12:10L (04:10Z)",
+    "Dep 10 Jan 23:50L (15:50Z)",
+    "10 Jan",
+    "SA281  PER → JNB",
+    "Dep 23:50L (15:50Z)",
+    "Arr 11 Jan 05:05L (03:05Z)",
+    "Block 11h15",
+    "Track: https://www.flightradar24.com/data/flights/sa281"
+   ],
+   "crew": [
+    "── Flight Crew ──",
+    "Captain: Miron Zonomessis (Pilot In Command)",
+    "First Officer: Kyle Naidoo (Co-Pilot)",
+    "First Officer: Vaughan Chapman (Inflight Relief Seat 3)",
+    "── Cabin Crew ──",
+    "Cabin Crew: Dhanasagree Naidoo",
+    "Cabin Crew: Masego Teme",
+    "Cabin Crew: Nobelungu Mayedwa",
+    "Cabin Crew: Brenda Rorke",
+    "Purser: Zukisa Gcilitshana",
+    "Cabin Crew: Magdeline Ramaremela",
+    "Cabin Crew: Daniel Thape",
+    "Cabin Crew: Mogogorwana Medcalf Leshaba",
+    "Cabin Crew: Malcolm Mbonani",
+    "Cabin Crew: Thato Weeto"
+   ],
+   "end": "2027-01-11 05:35",
+   "start": "2027-01-07 19:05",
+   "summary": "✈️ JNB-PER-JNB"
+  }
+ ],
+ "2027-01-12": [
+  {
+   "body": [],
+   "crew": null,
+   "end": "2027-01-13 06:00",
+   "start": "2027-01-12 00:00",
+   "summary": "🟢 DAY OFF"
+  }
+ ],
+ "2027-01-13": [
+  {
+   "body": [],
+   "crew": null,
+   "end": "2027-01-14 06:00",
+   "start": "2027-01-13 06:00",
+   "summary": "🟢 DAY OFF"
+  }
+ ],
+ "2027-01-14": [
+  {
+   "body": [
+    "Reserve Window",
+    "06:00L (04:00Z) - 20:00L (18:00Z)",
+    "Type: RESO",
+    "Base: Johannesburg Int'l"
+   ],
+   "crew": null,
+   "end": "2027-01-14 20:00",
+   "start": "2027-01-14 06:00",
+   "summary": "🟠 RESERVE"
+  }
+ ],
+ "2027-01-15": [
+  {
+   "body": [
+    "Reserve Window",
+    "08:00L (06:00Z) - 20:00L (18:00Z)",
+    "Type: RESO",
+    "Base: Johannesburg Int'l"
+   ],
+   "crew": null,
+   "end": "2027-01-15 20:00",
+   "start": "2027-01-15 08:00",
+   "summary": "🟠 RESERVE"
+  }
+ ],
+ "2027-01-16": [
+  {
+   "body": [
+    "Report",
+    "16 Jan 08:00L (06:00Z)"
+   ],
+   "crew": null,
+   "end": "2027-01-16 20:00",
+   "start": "2027-01-16 08:00",
+   "summary": "🟡 OPEN"
+  }
+ ],
+ "2027-01-17": [
+  {
+   "body": [],
+   "crew": null,
+   "end": "2027-01-18 06:00",
+   "start": "2027-01-17 00:00",
+   "summary": "🟢 DAY OFF"
+  }
+ ],
+ "2027-01-18": [
+  {
+   "body": [
+    "Report",
+    "18 Jan 19:05L (17:05Z)",
+    "JNB",
+    "18 Jan",
+    "SA280  JNB → PER",
+    "Dep 20:35L (18:35Z)",
+    "Arr 19 Jan 12:10L (04:10Z)",
+    "Block 09h35",
+    "Track: https://www.flightradar24.com/data/flights/sa280",
+    "Layover",
+    "Rendevous Hotel",
+    "Tel: (61)8 9245 1000",
+    "Email: npasqual@tfehotels.com",
+    "Arr 19 Jan 12:10L (04:10Z)",
+    "Dep 20 Jan 23:50L (15:50Z)",
+    "20 Jan",
+    "SA281  PER → JNB",
+    "Dep 23:50L (15:50Z)",
+    "Arr 21 Jan 05:05L (03:05Z)",
+    "Block 11h15",
+    "Track: https://www.flightradar24.com/data/flights/sa281"
+   ],
+   "crew": [
+    "── Flight Crew ──",
+    "Captain: Jacques De Lange (Pilot In Command)",
+    "First Officer: Nicole September (Co-Pilot)",
+    "First Officer: Vaughan Chapman (Inflight Relief Seat 3)",
+    "── Cabin Crew ──",
+    "Cabin Crew: Jaco Grobler",
+    "Cabin Crew: Clement Van Reenen",
+    "Cabin Crew: Nicolaas Janse Van Rensburg",
+    "Cabin Crew: Sheila Musi",
+    "Purser: Entle Qamata",
+    "Cabin Crew: Sibusiso Motsoene",
+    "Cabin Crew: Ruth Nekene",
+    "Cabin Crew: Zwivhuya Maimela",
+    "Cabin Crew: Mpho Mosole",
+    "Cabin Crew: Monde Dyakala"
+   ],
+   "end": "2027-01-21 05:35",
+   "start": "2027-01-18 19:05",
+   "summary": "✈️ JNB-PER-JNB"
+  }
+ ],
+ "2027-01-22": [
+  {
+   "body": [],
+   "crew": null,
+   "end": "2027-01-25 06:00",
+   "start": "2027-01-22 00:00",
+   "summary": "🟢 DAY OFF"
+  }
+ ],
+ "2027-01-25": [
+  {
+   "body": [
+    "Reserve Window",
+    "06:00L (04:00Z) - 20:00L (18:00Z)",
+    "Type: RESO",
+    "Base: Johannesburg Int'l"
+   ],
+   "crew": null,
+   "end": "2027-01-25 20:00",
+   "start": "2027-01-25 06:00",
+   "summary": "🟠 RESERVE"
+  }
+ ],
+ "2027-01-26": [
+  {
+   "body": [
+    "Reserve Window",
+    "08:30L (06:30Z) - 19:30L (17:30Z)",
+    "Type: 340F",
+    "Base: Johannesburg Int'l"
+   ],
+   "crew": null,
+   "end": "2027-01-26 19:30",
+   "start": "2027-01-26 08:30",
+   "summary": "🟠 RESERVE"
+  }
+ ],
+ "2027-01-27": [
+  {
+   "body": [
+    "Reserve Window",
+    "08:00L (06:00Z) - 20:00L (18:00Z)",
+    "Type: RESO",
+    "Base: Johannesburg Int'l"
+   ],
+   "crew": null,
+   "end": "2027-01-27 20:00",
+   "start": "2027-01-27 08:00",
+   "summary": "🟠 RESERVE"
+  }
+ ],
+ "2027-01-28": [
+  {
+   "body": [],
+   "crew": null,
+   "end": "2027-01-29 06:00",
+   "start": "2027-01-28 00:00",
+   "summary": "🟢 DAY OFF"
+  }
+ ],
+ "2027-01-29": [
+  {
+   "body": [],
+   "crew": null,
+   "end": "2027-01-30 06:00",
+   "start": "2027-01-29 06:00",
+   "summary": "🟢 DAY OFF"
+  }
+ ],
+ "2027-01-30": [
+  {
+   "body": [
+    "Report",
+    "30 Jan 19:05L (17:05Z)",
+    "JNB",
+    "30 Jan",
+    "SA280  JNB → PER",
+    "Dep 20:35L (18:35Z)",
+    "Arr 31 Jan 12:10L (04:10Z)",
+    "Block 09h35",
+    "Track: https://www.flightradar24.com/data/flights/sa280",
+    "Layover",
+    "Rendevous Hotel",
+    "Tel: (61)8 9245 1000",
+    "Email: npasqual@tfehotels.com",
+    "Arr 31 Jan 12:10L (04:10Z)",
+    "Dep 01 Feb 23:50L (15:50Z)",
+    "01 Feb",
+    "SA281  PER → JNB",
+    "Dep 23:50L (15:50Z)",
+    "Arr 02 Feb 05:05L (03:05Z)",
+    "Block 11h15",
+    "Track: https://www.flightradar24.com/data/flights/sa281"
+   ],
+   "crew": [
+    "── Flight Crew ──",
+    "Captain: Robert Knudsen (Pilot In Command)",
+    "First Officer: Mohau Tlhapuletsa (Co-Pilot)",
+    "First Officer: Vaughan Chapman (Inflight Relief Seat 3)",
+    "── Cabin Crew ──",
+    "Purser: Samantha Skosana",
+    "Cabin Crew: Bongiswa Qupa",
+    "Cabin Crew: Obakeng Tinyane",
+    "Cabin Crew: Thabang Thobane",
+    "Cabin Crew: Taylor Mokwena",
+    "Cabin Crew: Jeanette Msiza",
+    "Cabin Crew: Zandile Potgieter",
+    "Cabin Crew: Leslie Manus",
+    "Cabin Crew: Karabo Mapaila",
+    "Cabin Crew: Keneilwe Suza"
+   ],
+   "end": "2027-02-02 05:35",
+   "start": "2027-01-30 19:05",
+   "summary": "✈️ JNB-PER-JNB"
   }
  ],
  "2027-02-15": [
