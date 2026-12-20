@@ -1,13 +1,19 @@
 # ROSTER CHANGES (tracking since 21 Nov 2026)
 
-**Total changes: 33**
+**Total changes: 34**
 - 🔄 Swapped: 2
-- 👥 Crew: 11
+- 👥 Crew: 12
 - ➕ Added: 20
 
 Days currently different from the original roster: 0
 
 _Tracked from tomorrow onwards. Today's duties are excluded because actual flight times creep in on the day._
+
+## Logged 20 Dec 2026 17:33
+
+- **18 Jan 2027** 👥 Crew: ✈️ JNB-PER-JNB
+    - + Cabin Crew: Velile Ngobeni
+    - − Cabin Crew: Zwivhuya Maimela
 
 ## Logged 15 Dec 2026 16:25
 
