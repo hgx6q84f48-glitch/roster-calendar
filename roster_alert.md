@@ -1,10 +1,10 @@
 @hgx6q84f48-glitch
 
-Logged 20 Dec 2026 17:33
+Logged 21 Dec 2026 20:06
 
-- **18 Jan** 👥 Crew: ✈️ JNB-PER-JNB
+- **07 Jan** 👥 Crew: ✈️ JNB-PER-JNB
     - Crew list changed
 
-Total changes since original roster: 34
+Total changes since original roster: 35
 
 Full log: https://github.com/hgx6q84f48-glitch/roster-calendar/blob/main/roster_changes.md

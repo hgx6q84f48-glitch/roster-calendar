@@ -1,13 +1,19 @@
 # ROSTER CHANGES (tracking since 21 Nov 2026)
 
-**Total changes: 34**
+**Total changes: 35**
 - 🔄 Swapped: 2
-- 👥 Crew: 12
+- 👥 Crew: 13
 - ➕ Added: 20
 
 Days currently different from the original roster: 0
 
 _Tracked from tomorrow onwards. Today's duties are excluded because actual flight times creep in on the day._
+
+## Logged 21 Dec 2026 20:06
+
+- **07 Jan 2027** 👥 Crew: ✈️ JNB-PER-JNB
+    - + Cabin Crew: Reney Mulder
+    - − Cabin Crew: Magdeline Ramaremela
 
 ## Logged 20 Dec 2026 17:33
 
