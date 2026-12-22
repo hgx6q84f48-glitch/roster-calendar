@@ -1,7 +1,7 @@
 name: Update Roster ICS
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "15 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,6 +15,8 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -28,19 +30,26 @@ jobs:
           CREW_USER: ${{ secrets.CREW_USER }}
           CREW_PASS: ${{ secrets.CREW_PASS }}
         run: python roster_to_ics.py
+      - name: Commit and push
+        run: |
+          git config --global user.name "github-actions"
+          git config --global user.email "actions@github.com"
+          git add -A -- . ':!roster_alert.md' ':!roster_alert_title.txt'
+          git diff --staged --quiet || git commit -m "Update roster"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push rejected, fetching the latest version and retrying"
+            git pull --rebase -X theirs origin main
+          done
+          echo "Could not push after 3 attempts"
+          exit 1
       - name: Roster change alert
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
         run: |
           if [ -f roster_alert.md ]; then
-            gh issue create --title "$(cat roster_alert_title.txt)" --body-file roster_alert.md || echo "Could not create issue"
+            gh issue create --title "$(cat roster_alert_title.txt)" --body-file roster_alert.md
           fi
-          rm -f roster_alert.md roster_alert_title.txt
-      - name: Commit and push
-        run: |
-          git config --global user.name "github-actions"
-          git config --global user.email "actions@github.com"
-          git add -A
-          git diff --quiet && git diff --staged --quiet || git commit -m "Update roster"
-          git push
