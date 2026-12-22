@@ -1,8 +1,14 @@
 name: Update Roster ICS
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "0 * * * *"
   workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: roster-update
+  cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -22,6 +28,15 @@ jobs:
           CREW_USER: ${{ secrets.CREW_USER }}
           CREW_PASS: ${{ secrets.CREW_PASS }}
         run: python roster_to_ics.py
+      - name: Roster change alert
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          if [ -f roster_alert.md ]; then
+            gh issue create --title "$(cat roster_alert_title.txt)" --body-file roster_alert.md || echo "Could not create issue"
+          fi
+          rm -f roster_alert.md roster_alert_title.txt
       - name: Commit and push
         run: |
           git config --global user.name "github-actions"
