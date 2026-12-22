@@ -1,12 +1,18 @@
 # ROSTER CHANGES (tracking since 21 Nov 2026)
 
-**Total changes: 15**
+**Total changes: 16**
 - 🔄 Swapped: 2
-- 👥 Crew: 13
+- 👥 Crew: 14
 
 Days currently different from the original roster: 0
 
 _Tracked from tomorrow onwards. Today's duties are excluded because actual flight times creep in on the day._
+
+## Logged 22 Dec 2026 07:58
+
+- **31 Dec 2026** 👥 Crew: ✈️ JNB-LOS-JNB
+    - Added: Cabin Crew: Jaco Grobler
+    - Cabin Crew: Jordan Mays → Cabin Crew: Zinzi Jiyane
 
 ## Logged 21 Dec 2026 20:06
 
