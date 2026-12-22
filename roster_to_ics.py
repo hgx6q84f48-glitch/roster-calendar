@@ -1177,9 +1177,34 @@ def write_markdown(log, baseline, current):
     with open(CHANGES_MD, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
 
+def flight_crew_changed(lines):
+    """True if a crew change involves the pilots, not just cabin crew."""
+    old, new = set(), set()
+
+    def add(target, text):
+        text = text.strip()
+        if text and not text.startswith(("Cabin Crew:", "Purser:", "──")):
+            target.add(text)
+
+    for l in lines:
+        if l.startswith("+ "):
+            add(new, l[2:])
+        elif l.startswith("− "):
+            add(old, l[2:])
+        elif " → " in l:
+            a, b = l.split(" → ", 1)
+            add(old, a)
+            add(new, b)
+    return old != new
+
 def write_alert(new_entries, log, stamp):
     """Writes the files the workflow turns into a GitHub Issue (= your email).
-    Crew names are left out because the repo is public."""
+    Emails cover duty changes and flight crew changes. Cabin crew changes
+    are only in the log. Names are left out because the repo is public."""
+    new_entries = [
+        e for e in new_entries
+        if e["category"] != "Crew" or flight_crew_changed(e["lines"])
+    ]
     if not new_entries:
         return
 
@@ -1204,7 +1229,7 @@ def write_alert(new_entries, log, stamp):
             f"{e['category']}: {e['summary']}"
         )
         if e["category"] == "Crew":
-            lines.append("    - Crew list changed")
+            lines.append("    - Flight crew changed (names in the full log)")
         else:
             for l in e["lines"]:
                 lines.append(f"    - {pretty(l)}")
