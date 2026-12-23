@@ -941,7 +941,7 @@ BEGIN:VEVENT
 SUMMARY:📊 JUN 2026 TOTALS
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
-DTSTAMP:20261223T043341Z
+DTSTAMP:20261223T050350Z
 UID:totals-2026-06@roster-calendar
 DESCRIPTION:Block time: 20h50\nSectors: 2\nPairings: 1\nReserve days: 0\nF
  light watch days: 0\nTraining days: 0\nLeave/sick days: 0\nDFDs: 0
@@ -950,7 +950,7 @@ BEGIN:VEVENT
 SUMMARY:📊 JUL 2026 TOTALS
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
-DTSTAMP:20261223T043341Z
+DTSTAMP:20261223T050350Z
 UID:totals-2026-07@roster-calendar
 DESCRIPTION:Block time: 20h50\nSectors: 2\nPairings: 1\nReserve days: 2\nF
  light watch days: 0\nTraining days: 0\nLeave/sick days: 16\nDFDs: 6
@@ -959,7 +959,7 @@ BEGIN:VEVENT
 SUMMARY:📊 AUG 2026 TOTALS
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
-DTSTAMP:20261223T043341Z
+DTSTAMP:20261223T050350Z
 UID:totals-2026-08@roster-calendar
 DESCRIPTION:Block time: 41h40\nSectors: 4\nPairings: 2\nReserve days: 4\nF
  light watch days: 0\nTraining days: 0\nLeave/sick days: 1\nDFDs: 13
@@ -968,7 +968,7 @@ BEGIN:VEVENT
 SUMMARY:📊 SEP 2026 TOTALS
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
-DTSTAMP:20261223T043341Z
+DTSTAMP:20261223T050350Z
 UID:totals-2026-09@roster-calendar
 DESCRIPTION:Block time: 30h15\nSectors: 3\nPairings: 2\nReserve days: 7\nF
  light watch days: 0\nTraining days: 1\nLeave/sick days: 2\nDFDs: 10
@@ -977,7 +977,7 @@ BEGIN:VEVENT
 SUMMARY:📊 OCT 2026 TOTALS
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
-DTSTAMP:20261223T043341Z
+DTSTAMP:20261223T050350Z
 UID:totals-2026-10@roster-calendar
 DESCRIPTION:Block time: 65h20\nSectors: 7\nPairings: 3\nReserve days: 1\nF
  light watch days: 0\nTraining days: 0\nLeave/sick days: 7\nDFDs: 8
@@ -986,7 +986,7 @@ BEGIN:VEVENT
 SUMMARY:📊 NOV 2026 TOTALS
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-DTSTAMP:20261223T043341Z
+DTSTAMP:20261223T050350Z
 UID:totals-2026-11@roster-calendar
 DESCRIPTION:Block time: 20h50\nSectors: 2\nPairings: 1\nReserve days: 3\nF
  light watch days: 0\nTraining days: 3\nLeave/sick days: 6\nDFDs: 11
@@ -995,7 +995,7 @@ BEGIN:VEVENT
 SUMMARY:📊 DEC 2026 TOTALS
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-DTSTAMP:20261223T043341Z
+DTSTAMP:20261223T050350Z
 UID:totals-2026-12@roster-calendar
 DESCRIPTION:Block time: 53h55\nSectors: 6\nPairings: 3\nReserve days: 5\nF
  light watch days: 0\nTraining days: 0\nLeave/sick days: 3\nDFDs: 10
@@ -1004,7 +1004,7 @@ BEGIN:VEVENT
 SUMMARY:📊 JAN 2027 TOTALS
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261223T043341Z
+DTSTAMP:20261223T050350Z
 UID:totals-2027-01@roster-calendar
 DESCRIPTION:Block time: 51h15\nSectors: 5\nPairings: 3\nReserve days: 4\nF
  light watch days: 3\nTraining days: 0\nLeave/sick days: 0\nDFDs: 11
@@ -1013,18 +1013,18 @@ BEGIN:VEVENT
 SUMMARY:📊 FEB 2027 TOTALS
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-DTSTAMP:20261223T043341Z
+DTSTAMP:20261223T050350Z
 UID:totals-2027-02@roster-calendar
 DESCRIPTION:Block time: 11h15\nSectors: 1\nPairings: 0\nReserve days: 0\nF
  light watch days: 0\nTraining days: 0\nLeave/sick days: 14\nDFDs: 0
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🔄 Synced 23 Dec 06:33
+SUMMARY:🔄 Synced 23 Dec 07:03
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261223T043341Z
+DTSTAMP:20261223T050350Z
 UID:sync-marker@roster-calendar
-DESCRIPTION:Last successful roster update: 23 Dec 2026 06:33\nDuties loade
+DESCRIPTION:Last successful roster update: 23 Dec 2026 07:03\nDuties loade
  d: 138
 END:VEVENT
 END:VCALENDAR
