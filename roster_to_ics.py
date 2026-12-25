@@ -31,6 +31,7 @@ BASELINE_FILE = "roster_baseline.json"
 SNAPSHOT_FILE = "roster_snapshot.json"
 CHANGES_JSON  = "roster_changes.json"
 CHANGES_MD    = "roster_changes.md"
+CREW_FILE     = "roster_crew.json"
 ALERT_FILE    = "roster_alert.md"
 ALERT_TITLE   = "roster_alert_title.txt"
 
@@ -307,7 +308,31 @@ def fetch_crew_for_pairing(page, elem):
 # different dates is always fetched independently
 # =====================================================
 
+def has_crew(crew):
+    return bool(crew and (crew[0] or crew[1]))
+
 def fetch_all_crew(page):
+    """Scan all pairings. If any upcoming ones come back without crew,
+    reload the roster and try those once more."""
+    crew_by_pairing = scan_crew(page, {})
+    today = datetime.now(SA_TZ).strftime("%Y-%m-%d")
+
+    def missing():
+        return [k for k, v in crew_by_pairing.items()
+                if not has_crew(v) and k.split("|")[-1] >= today]
+
+    if not crew_by_pairing or missing():
+        print(f"\n🔁 Crew missing for {len(missing())} pairing(s), trying again...")
+        try:
+            open_roster(page)
+            crew_by_pairing = scan_crew(page, crew_by_pairing)
+        except Exception as e:
+            print(f"   ⚠️ Second try failed: {e}")
+        print(f"🔁 Still missing: {len(missing())}")
+
+    return crew_by_pairing
+
+def scan_crew(page, crew_by_pairing):
     print("\n🧑‍✈️ Fetching crew data for all pairings...")
 
     try:
@@ -318,8 +343,6 @@ def fetch_all_crew(page):
             print("   ✅ Dismissed notify modal")
     except:
         pass
-
-    crew_by_pairing = {}
 
     for month_offset in range(3):
 
@@ -366,7 +389,7 @@ def fetch_all_crew(page):
 
                 unique_key = f"{pairing_code}|{date_str or 'unknown'}"
 
-                if unique_key in crew_by_pairing:
+                if has_crew(crew_by_pairing.get(unique_key)):
                     print(f"   ⏭  Already have: {unique_key}")
                     continue
 
@@ -391,10 +414,51 @@ def fetch_all_crew(page):
     return crew_by_pairing
 
 # =====================================================
+# SAVED CREW — the last crew list seen for each pairing,
+# used when a run can't fetch it from the portal
+# =====================================================
+
+def update_saved_crew(crew_by_pairing):
+    now = datetime.now(SA_TZ)
+    saved = load_json(CREW_FILE, {})
+    for key, crew in crew_by_pairing.items():
+        if has_crew(crew):
+            saved[key] = {"flight": crew[0], "cabin": crew[1],
+                          "seen": now.strftime("%Y-%m-%d %H:%M")}
+    cutoff = (now - timedelta(days=60)).strftime("%Y-%m-%d")
+    saved = {k: v for k, v in saved.items() if k.split("|")[-1] >= cutoff}
+    save_json(CREW_FILE, saved)
+    return saved
+
+def pick_crew(pairing_code, date_key, crew_by_pairing, saved_crew):
+    """Returns (flight crew, cabin crew, note) or None."""
+    unique_key = f"{pairing_code}|{date_key}"
+
+    crew = crew_by_pairing.get(unique_key)
+    if has_crew(crew):
+        return crew[0], crew[1], ""
+
+    for k, v in crew_by_pairing.items():
+        if k.endswith(f"|{date_key}") and has_crew(v):
+            return v[0], v[1], ""
+
+    # Same pairing and date only, so a changed trip never shows old crew
+    old = (saved_crew or {}).get(unique_key)
+    if old:
+        print(f"💾 Using saved crew for {unique_key} (seen {old['seen']})")
+        note = ""
+        seen = parse_dt(old["seen"])
+        now = datetime.now(SA_TZ).replace(tzinfo=None)
+        if seen and now - seen > timedelta(hours=12):
+            note = f"{CREW_NOTE} {seen.strftime('%d %b %H:%M')}"
+        return old["flight"], old["cabin"], note
+    return None
+
+# =====================================================
 # PARSE ROSTER XML
 # =====================================================
 
-def parse(xml_data, crew_by_pairing):
+def parse(xml_data, crew_by_pairing, saved_crew=None):
     FLIGHT_LOG.clear()
     root = ET.fromstring(xml_data)
     activities = []
@@ -755,17 +819,10 @@ def parse(xml_data, crew_by_pairing):
         # ── Crew — match by pairing code + start date ──
         if pairing_code:
             date_key = start_dt.strftime("%Y-%m-%d")
-            unique_key = f"{pairing_code}|{date_key}"
-            crew = crew_by_pairing.get(unique_key)
-
-            if not crew:
-                for k, v in crew_by_pairing.items():
-                    if k.endswith(f"|{date_key}"):
-                        crew = v
-                        break
+            crew = pick_crew(pairing_code, date_key, crew_by_pairing, saved_crew)
 
             if crew:
-                flight_crew, cabin_crew = crew
+                flight_crew, cabin_crew, crew_note = crew
                 if flight_crew:
                     description_lines.append("── Flight Crew ──")
                     description_lines.extend(flight_crew)
@@ -774,6 +831,8 @@ def parse(xml_data, crew_by_pairing):
                     description_lines.append("── Cabin Crew ──")
                     description_lines.extend(cabin_crew)
                     description_lines.append("")
+                if crew_note:
+                    description_lines.append(crew_note)
 
         description_lines = [
             report_airport if line == "__AIRPORT__" else line
@@ -984,6 +1043,7 @@ def save(cal):
 # CHANGE TRACKING
 # =====================================================
 
+CREW_NOTE = "Crew last confirmed"
 CREW_MARKERS = ("── Flight Crew ──", "── Cabin Crew ──")
 CATEGORY_ORDER = ["Swapped", "Times", "Details", "Crew", "Added", "Removed"]
 CATEGORY_ICON = {
@@ -1026,7 +1086,8 @@ def split_description(desc):
         return body, None
     cut = min(positions)
     body = [SA_SUFFIX_RE.sub("", l) for l in desc[:cut].split("\n") if l.strip()]
-    crew = [l for l in desc[cut:].split("\n") if l.strip()]
+    crew = [l for l in desc[cut:].split("\n")
+            if l.strip() and not l.startswith(CREW_NOTE)]
     return body, crew
 
 def build_state(activities):
@@ -1387,7 +1448,8 @@ if __name__ == "__main__":
         open_roster(page)
         xml_data = fetch_roster_xml(page)
         crew_by_pairing = fetch_all_crew(page)
-        activities = parse(xml_data, crew_by_pairing)
+        saved_crew = update_saved_crew(crew_by_pairing)
+        activities = parse(xml_data, crew_by_pairing, saved_crew)
 
         now = datetime.now(SA_TZ)
         cal = build_ics(activities, now)
