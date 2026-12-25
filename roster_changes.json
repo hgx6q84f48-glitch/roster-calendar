@@ -150,6 +150,13 @@
    ],
    "logged": "22 Dec 2026 07:58",
    "summary": "✈️ JNB-LOS-JNB"
+  },
+  {
+   "category": "Swapped",
+   "date": "2026-12-29",
+   "lines": [],
+   "logged": "25 Dec 2026 20:33",
+   "summary": "🟡 OPEN → 🟠 RESERVE"
   }
  ],
  "migrations": [

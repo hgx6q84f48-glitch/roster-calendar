@@ -1,12 +1,16 @@
 # ROSTER CHANGES (tracking since 21 Nov 2026)
 
-**Total changes: 16**
-- 🔄 Swapped: 2
+**Total changes: 17**
+- 🔄 Swapped: 3
 - 👥 Crew: 14
 
-Days currently different from the original roster: 0
+Days currently different from the original roster: 1
 
 _Tracked from tomorrow onwards. Today's duties are excluded because actual flight times creep in on the day._
+
+## Logged 25 Dec 2026 20:33
+
+- **29 Dec 2026** 🔄 Swapped: 🟡 OPEN → 🟠 RESERVE
 
 ## Logged 22 Dec 2026 07:58
 
