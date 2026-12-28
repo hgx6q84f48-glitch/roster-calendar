@@ -4,7 +4,7 @@
 - 🔄 Swapped: 3
 - 👥 Crew: 16
 
-Days currently different from the original roster: 1
+Days currently different from the original roster: 0
 
 _Tracked from tomorrow onwards. Today's duties are excluded because actual flight times creep in on the day._
 
