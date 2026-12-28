@@ -166,6 +166,16 @@
    ],
    "logged": "28 Dec 2026 05:04",
    "summary": "✈️ JNB-LOS-JNB"
+  },
+  {
+   "category": "Crew",
+   "date": "2026-12-31",
+   "lines": [
+    "− Cabin Crew: Zinzi Jiyane",
+    "+ Cabin Crew: Mpiyakhe Shabalala"
+   ],
+   "logged": "28 Dec 2026 21:03",
+   "summary": "✈️ JNB-LOS-JNB"
   }
  ],
  "migrations": [

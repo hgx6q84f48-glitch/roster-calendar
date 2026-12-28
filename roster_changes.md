@@ -1,12 +1,18 @@
 # ROSTER CHANGES (tracking since 21 Nov 2026)
 
-**Total changes: 18**
+**Total changes: 19**
 - 🔄 Swapped: 3
-- 👥 Crew: 15
+- 👥 Crew: 16
 
 Days currently different from the original roster: 1
 
 _Tracked from tomorrow onwards. Today's duties are excluded because actual flight times creep in on the day._
+
+## Logged 28 Dec 2026 21:03
+
+- **31 Dec 2026** 👥 Crew: ✈️ JNB-LOS-JNB
+    - Removed: Cabin Crew: Zinzi Jiyane
+    - Added: Cabin Crew: Mpiyakhe Shabalala
 
 ## Logged 28 Dec 2026 05:04
 
