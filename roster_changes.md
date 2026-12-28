@@ -1,12 +1,17 @@
 # ROSTER CHANGES (tracking since 21 Nov 2026)
 
-**Total changes: 17**
+**Total changes: 18**
 - 🔄 Swapped: 3
-- 👥 Crew: 14
+- 👥 Crew: 15
 
 Days currently different from the original roster: 1
 
 _Tracked from tomorrow onwards. Today's duties are excluded because actual flight times creep in on the day._
+
+## Logged 28 Dec 2026 05:04
+
+- **31 Dec 2026** 👥 Crew: ✈️ JNB-LOS-JNB
+    - Added: Cabin Crew: Jacques Pretorius (PAX)
 
 ## Logged 25 Dec 2026 20:33
 
