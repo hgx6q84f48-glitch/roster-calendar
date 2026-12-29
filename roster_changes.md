@@ -1,12 +1,17 @@
 # ROSTER CHANGES (tracking since 21 Nov 2026)
 
-**Total changes: 20**
+**Total changes: 21**
 - 🔄 Swapped: 3
-- 👥 Crew: 17
+- 👥 Crew: 18
 
 Days currently different from the original roster: 0
 
 _Tracked from tomorrow onwards. Today's duties are excluded because actual flight times creep in on the day._
+
+## Logged 29 Dec 2026 14:14
+
+- **31 Dec 2026** 👥 Crew: ✈️ JNB-LOS-JNB
+    - Added: First Officer: Gilbert Meyer (Co-Pilot)
 
 ## Logged 29 Dec 2026 13:33
 
