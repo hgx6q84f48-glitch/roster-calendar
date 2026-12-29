@@ -1,12 +1,17 @@
 # ROSTER CHANGES (tracking since 21 Nov 2026)
 
-**Total changes: 19**
+**Total changes: 20**
 - 🔄 Swapped: 3
-- 👥 Crew: 16
+- 👥 Crew: 17
 
 Days currently different from the original roster: 0
 
 _Tracked from tomorrow onwards. Today's duties are excluded because actual flight times creep in on the day._
+
+## Logged 29 Dec 2026 13:33
+
+- **31 Dec 2026** 👥 Crew: ✈️ JNB-LOS-JNB
+    - Removed: First Officer: Siphesihle Mabaso (Co-Pilot)
 
 ## Logged 28 Dec 2026 21:03
 

@@ -176,6 +176,15 @@
    ],
    "logged": "28 Dec 2026 21:03",
    "summary": "✈️ JNB-LOS-JNB"
+  },
+  {
+   "category": "Crew",
+   "date": "2026-12-31",
+   "lines": [
+    "− First Officer: Siphesihle Mabaso (Co-Pilot)"
+   ],
+   "logged": "29 Dec 2026 13:33",
+   "summary": "✈️ JNB-LOS-JNB"
   }
  ],
  "migrations": [
