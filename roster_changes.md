@@ -1,12 +1,17 @@
 # ROSTER CHANGES (tracking since 21 Nov 2026)
 
-**Total changes: 21**
+**Total changes: 22**
 - 🔄 Swapped: 3
-- 👥 Crew: 18
+- 👥 Crew: 19
 
 Days currently different from the original roster: 0
 
 _Tracked from tomorrow onwards. Today's duties are excluded because actual flight times creep in on the day._
+
+## Logged 30 Dec 2026 11:04
+
+- **31 Dec 2026** 👥 Crew: ✈️ JNB-LOS-JNB
+    - Removed: Cabin Crew: Templeton Oyo
 
 ## Logged 29 Dec 2026 14:14
 
