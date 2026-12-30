@@ -1,12 +1,17 @@
 # ROSTER CHANGES (tracking since 21 Nov 2026)
 
-**Total changes: 22**
+**Total changes: 23**
 - 🔄 Swapped: 3
-- 👥 Crew: 19
+- 👥 Crew: 20
 
 Days currently different from the original roster: 0
 
 _Tracked from tomorrow onwards. Today's duties are excluded because actual flight times creep in on the day._
+
+## Logged 30 Dec 2026 12:33
+
+- **31 Dec 2026** 👥 Crew: ✈️ JNB-LOS-JNB
+    - Added: Cabin Crew: Mandisa Mqashane
 
 ## Logged 30 Dec 2026 11:04
 
